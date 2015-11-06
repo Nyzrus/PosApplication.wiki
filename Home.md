@@ -9,6 +9,8 @@ In this project, I really tried to stress a separation of layers as advised by M
 ###Login Page###
 ![LoginPage](https://github.com/Nyzrus/PosApplication/blob/InitialBranch/PosApplication/pics/login.png)
 
+The login JSP is connected to a servlet that passes the textbox parameters to a service class which percolates the parameters through a service layer to a database layer which checks the info against user information stored in the Hibernate database. The authentication query is returned as a boolean which is passed back through the service layer to the servlet which grants/denies access accordingly.
+
 ###Table View###
 ![Add User](https://github.com/Nyzrus/PosApplication/blob/InitialBranch/PosApplication/pics/tableView.png)
 
