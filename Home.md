@@ -5,8 +5,8 @@ POS(Point of Sale) Applications are used in every modern restaurant for digitall
 I've worked in restaurants for a long time, and I thought it would be a fun project to use some J2EE tools to build one myself. I kept the UI pretty simple for speed of development.
 
 Technologies used:
-Java, Javascript, XML, HQL, HTML, CSS
-J2EE, Hibernate, Servlets, JSP, PostGres
+Java, Javascript, XML, HQL, HTML, CSS<br>
+J2EE, Hibernate, Servlets, JSP, PostGres<br>
 Eclipse IDE, Tomcat Server
 
 In this project, I really tried to stress a separation of layers as advised by Martin Fowler in his seminal work, Patterns of Enterprise Application Architecture. As one can see in the project structure I attempted to keep the various logic layers as separate as possible delineating View(effectively the JSP and CSS files), DTO, Service, and Database layers.
