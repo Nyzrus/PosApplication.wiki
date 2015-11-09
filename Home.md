@@ -4,7 +4,7 @@ POS(Point of Sale) Applications are used in every modern restaurant for digitall
 
 I've worked in restaurants for a long time, and I thought it would be a fun project to use some J2EE tools to build one myself. I kept the UI pretty simple for speed of development.
 
-Technologies used:
+Technologies used:<br>
 Java, Javascript, XML, HQL, HTML, CSS<br>
 J2EE, Hibernate, Servlets, JSP, PostGres<br>
 Eclipse IDE, Tomcat Server
